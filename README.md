@@ -13,7 +13,7 @@ Which popular WooCommerce plugins declare support for **HPOS** (High-Performance
 - `woocommerce-plugin-compatibility.csv`
 - `woocommerce-plugin-compatibility.json` (same rows)
 
-This repository holds a dated snapshot. The current data is on the website:
+This repository is refreshed every Monday. The website has the current data:
 
 - [HPOS compatible plugins](https://plugingauge.com/compatibility/woocommerce/hpos/)
 - [Plugins compatible with the Checkout Blocks](https://plugingauge.com/compatibility/woocommerce/checkout-blocks/)
